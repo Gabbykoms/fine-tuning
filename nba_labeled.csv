@@ -1,0 +1,226 @@
+text,label,prelabeled
+"I've been looking at Nikola Jokic's numbers this season, and his 32.6% assist percentage is the highest in the league among players with at least 20 MPG - it's crazy to think he's still getting better as a playmaker.",analysis,True
+"LeBron's decreased 3PT attempts per game (from 6.0 to 4.5) have actually led to a more efficient offense for the Lakers, with their ORTG increasing by 2.5 points per 100 possessions when he takes fewer threes.",analysis,True
+"The Celtics' switch to a more small-ball oriented lineup has paid dividends, as they've outscored opponents by 12.1 points per 100 possessions with Al Horford at the 5 - that's a huge improvement over their -2.5 mark with him at the 4.",analysis,True
+"Over the last 5 postseasons, teams that have ranked top-3 in defensive efficiency during the regular season have gone on to win 4 championships - with the Bucks currently sitting at 2nd in DEFF, they're looking like a strong bet to make a deep run.",analysis,True
+"Since the All-Star break, Steph Curry has been on a tear, shooting 45.1% from three on 11.4 attempts per game - if he can keep that up, the Warriors' offense is going to be nearly impossible to stop in the playoffs.",analysis,True
+"Looking at the trade deadline deals, I think the Suns' acquisition of Kevin Durant could be a game-changer - with him on the court, they've got a +10.5 net rating, which would be the best in the league over a full season.",analysis,True
+"Joel Embiid's rebounding numbers have taken a hit this year, down to 9.6 per game from 11.7 last season - however, his increased focus on playmaking (up to 4.5 APG from 3.5) has helped the 76ers' offense stay afloat despite some other injuries.",analysis,True
+"The Nuggets' bench has been a major factor in their success, outscoring opponents by 5.1 points per 100 possessions - that's the 2nd-best mark in the league, and a big reason why they're contenders out West.",analysis,True
+"In games where Giannis Antetokounmpo scores 30+ points, the Bucks are 25-5 - that's a pretty strong indicator that he's still the key to their championship hopes, and they need to find ways to get him going on a consistent basis.",analysis,True
+"Historically, teams that have made the Finals with a top-5 offense and a bottom-10 defense have gone on to win the championship just 12% of the time - with the Warriors currently sitting at 2nd in OEFF and 23rd in DEFF, they've got their work cut out for them if they want to bring home another title.",analysis,True
+"I've been looking at Nikola Jokic's playoff numbers and I'm convinced he's the most dominant big man in the league - he's averaging 28.5 points, 12.3 rebounds, and 8.5 assists per game in the postseason, with a 64.1 true shooting percentage, which is the highest in NBA history for a player with at least 500 playoff minutes.",analysis,True
+"LeBron's teams have had a remarkable trend of improving their three-point shooting in the playoffs - since 2011, his teams have increased their 3PT% by an average of 3.2% in the postseason, which is the largest margin among all players with at least 50 playoff games in that span.",analysis,True
+"The Celtics' switch to a smaller lineup has paid huge dividends on defense - since the All-Star break, they've allowed just 103.2 points per 100 possessions with Grant Williams at center, compared to 112.1 points per 100 possessions with Robert Williams at center, according to Cleaning the Glass.",analysis,True
+"Curry's off-the-dribble three-point shooting has been incredibly clutch this season - he's made 43.8% of his off-the-dribble threes in the 4th quarter, which is the highest mark in the league among players with at least 50 attempts, and 10.5% higher than his overall off-the-dribble 3PT%.",analysis,True
+"The Bucks' decision to trade for Jrue Holiday has been a masterstroke - they've outscored opponents by 12.1 points per 100 possessions with Holiday on the court, which is the best on-court net rating among all players with at least 1000 minutes played this season, per NBA.com.",analysis,True
+"I think people are sleeping on the Nuggets' chances in the West - they've been one of the most consistent teams in the league, with a 92.4% chance of making the playoffs according to FiveThirtyEight, and Jokic is playing at an MVP level, with a 31.4 PER that's the highest in the league among players with at least 1000 minutes played.",analysis,True
+"The Lakers' struggles on the road are a major concern - they've lost 12 of their last 15 road games, with a -5.3 net rating that's the worst in the league among playoff teams, and LeBron's numbers have taken a significant hit, with his true shooting percentage dropping from 64.1% at home to 56.3% on the road.",analysis,True
+"The 76ers' trade for Tobias Harris has been a huge success - he's averaging 20.5 points, 7.5 rebounds, and 3.5 assists per game since the trade, with a 61.2 true shooting percentage that's the highest in the league among players with at least 500 minutes played in that span.",analysis,True
+"The Warriors' small-ball lineup has been incredibly effective - they've outscored opponents by 15.1 points per 100 possessions with Curry, Thompson, and Green on the court together, which is the best on-court net rating among all three-man lineups with at least 500 minutes played this season, per NBA.com.",analysis,True
+"I think the Jazz are due for a regression - they've been outscoring opponents by 6.5 points per 100 possessions, but their expected net rating based on their four factors is just +2.5, which is a significant discrepancy, and their 3PT% is due to come back down to earth, as they're currently making 38.5% of their threes, which is the highest mark in the league.",analysis,True
+"I've been saying it all season, but Nikola Jokic's passing ability is underrated - he's averaging 8.8 assists per game, which is the highest mark by a center since Wilt Chamberlain in 1968. This versatility is a key reason the Nuggets have been so dominant in the West.",analysis,True
+"LeBron's clutch shooting has been a topic of discussion lately, but the numbers don't lie: he's shooting 45.6% from three in crunch time this season, which is actually higher than Steph Curry's career mark of 43.8%. Maybe we should give King James more credit for his late-game heroics.",analysis,True
+"The Celtics' defense has been stifling this postseason, allowing just 101.4 points per 100 possessions - the best mark of any team that's played at least 10 playoff games. This is largely due to their switch-heavy scheme, which has limited opponents to just 32.1% shooting from three.",analysis,True
+"I did some research and found that teams who rank top-5 in both offensive and defensive efficiency have gone on to win the championship 75% of the time since 2010. Given the Bucks' current standing in both categories, I think they're the clear favorites to take it all this year.",analysis,True
+"People are sleeping on the Warriors' chances of making a deep run, but their bench production has been incredible - they're outscoring opponents by 5.5 points per 100 possessions when their starters are off the court, which is the best mark in the league. This depth could be the difference-maker in the playoffs.",analysis,True
+"The Lakers' decision to trade for Davis was a smart one, as he's posted a 26.7% usage rate and 123.5 ORTG since joining the team - both of which are career highs. This surge in production has been a key factor in their rise to the top of the Western Conference standings.",analysis,True
+"I've been analyzing the trend of playoff teams who have a high pace and found that they tend to struggle in the second round - since 2015, teams that rank top-5 in pace during the regular season have been eliminated in the second round 60% of the time. This could be a concern for the Hawks, who led the league in pace this year.",analysis,True
+"Curry's off-the-dribble shooting has been on another level this season, as he's making 43.5% of his pull-up threes - the highest mark of his career. This is a huge reason why the Warriors have been able to maintain their elite offense despite Klay's injury.",analysis,True
+"The 76ers' struggles in the playoffs can be attributed to their lack of depth - they're being outscored by 4.2 points per 100 possessions when Embiid is off the court, which is the worst mark of any team that's made the playoffs. Until they address this issue, I don't see them making a deep run.",analysis,True
+"I took a look at the historical data on teams that have come back from 3-1 deficits in the playoffs and found that they've gone on to win the series just 12% of the time since 2000. Given this trend, I think the Clippers are in trouble despite their game 5 win - the Nuggets are still the clear favorites to advance.",analysis,True
+"I've been looking at Nikola Jokic's numbers and I'm convinced he's the most dominant big man in the league right now. He's averaging 24.5 points, 11.8 rebounds, and 8.8 assists per game, with a 58.3% true shooting percentage - the only player in NBA history to put up those numbers over a full season is Wilt Chamberlain.",analysis,True
+"The Celtics' playoff struggles can be directly attributed to their three-point shooting woes. In the regular season, they shot 36.2% from deep, but in the playoffs that number drops to 32.1% - if they can't figure out how to get that number back up, I don't see them making a deep run.",analysis,True
+"LeBron James is often criticized for his playoff flops, but the numbers tell a different story. He has a 28.5 points, 7.7 rebounds, and 7.2 assists per game playoff average, with a 50.2% true shooting percentage - those are all-time great numbers, and I think he deserves more credit for his postseason performances.",analysis,True
+"The Warriors' small-ball lineup is a game-changer, and the stats back it up. When Curry, Poole, Wiggins, Green, and Looney are on the court together, they have a +12.5 net rating - that's a full 10 points better than their overall team net rating.",analysis,True
+"People are sleeping on the Suns' chances this year, but I think they have a real shot at making the Western Conference Finals. They have a top-5 offense and a top-10 defense, and Deandre Ayton is finally living up to his potential - his 18.5 points and 11.5 rebounds per game are a huge boost to their frontcourt.",analysis,True
+"The Lakers' trade for Davis was a huge success, and the numbers prove it. With Davis on the court, the Lakers have a +6.5 net rating, compared to -2.1 without him - that's a massive swing, and it's clear he's the key to their championship hopes.",analysis,True
+"Curry's off-the-dribble shooting is still elite, even at 34 years old. He's making 43.8% of his pull-up threes, which is the highest mark in the league among players with at least 200 attempts - that's a testament to his incredible work ethic and skill level.",analysis,True
+"The 76ers' bench production has been a major issue all season, and it's going to be a problem in the playoffs. They're getting just 24.5 points per game from their reserves, which is 5th-worst in the league - if they can't get some consistent scoring from their bench, I don't see them making a deep run.",analysis,True
+"The Bucks' defense has been incredible this year, and it's all thanks to their stifling paint protection. They're allowing just 42.1 points per game in the paint, which is the lowest mark in the league - that's a huge credit to their big men, particularly Giannis and Lopez.",analysis,True
+"The Nuggets' decision to trade for Murray was a huge gamble, but it's paid off in a big way. Murray is averaging 19.5 points and 5.5 assists per game, with a 38.5% three-point percentage - those numbers are a huge boost to their backcourt, and I think they're now the favorites to win the Western Conference.",analysis,True
+"I've been looking at Nikola Jokic's numbers, and his 32.6% assist percentage is the highest in the league among players with at least 20 usage percentage - it's clear he's the real deal as a playmaker, and the Nuggets are lucky to have him.",analysis,True
+"People are sleeping on the Celtics' chances in the East, but their 103.8 defensive rating since the All-Star break is the best in the conference, and with Tatum and Brown's continued development, I think they're a dark horse contender.",analysis,True
+"LeBron's clutch shooting has been a topic of discussion lately, but the numbers don't lie - he's got a 45.1% FG percentage in the 4th quarter this season, which is actually higher than his overall FG percentage, so I think the narrative that he's lost his clutch gene is overblown.",analysis,True
+"The Warriors' small-ball lineup with Curry, Poole, Wiggins, Green, and Looney has been incredibly effective, with a +14.1 net rating in 150 minutes played together - I think we'll see more of this lineup in the playoffs.",analysis,True
+"The Nuggets' decision to trade for Aaron Gordon has been a great move, as he's added a new dimension to their defense with his 1.9 blocks per game, and his 64.5% true shooting percentage is a career high - he's been the perfect fit for their system.",analysis,True
+"I've been analyzing the Cavaliers' playoff chances, and their 23-12 record against teams below .500 is a concern - in the playoffs, you can't just turn it on against good teams, you need to be able to beat the bad ones consistently too.",analysis,True
+"Curry's off-the-dribble 3-point shooting has been insane this season, with a 43.8% 3PT percentage on 7.5 attempts per game - for comparison, Lillard has a 36.4% 3PT percentage on 7.3 attempts per game, so Curry is really in a class of his own.",analysis,True
+"The 76ers' bench has been a major issue this season, with a -5.3 net rating that ranks 25th in the league - they need to make some moves to shore up their depth if they want to make a deep playoff run.",analysis,True
+"The Grizzlies' fast break has been one of the most effective in the league, with a 1.23 points per possession mark that's 2nd in the NBA - Ja Morant's speed and agility have been a huge factor in this, and I think they'll be a tough matchup for any team in the playoffs.",analysis,True
+"The Lakers' decision to start Carmelo Anthony over Talen Horton-Tucker has been a head-scratcher for me, especially given that THT has a 5.5% higher true shooting percentage and a 3.4% higher steal percentage - I think they need to reconsider their lineup and give the young guy more minutes.",analysis,True
+"I've been looking at Nikola Jokic's numbers and I'm convinced he's the most versatile big man in the league. He's averaging 24.5 points, 10.2 rebounds, and 8.9 assists per game, which is eerily similar to Wilt Chamberlain's 1966-67 season where he averaged 24.1 points, 10.9 rebounds, and 7.8 assists.",analysis,True
+"LeBron James is still an elite playmaker, with a 34.6% assist percentage this season, which is higher than his career average of 32.4%. This is a key reason why the Lakers have been able to stay competitive despite their lack of depth.",analysis,True
+"The Celtics' bench has been a major issue this postseason, with a -5.1 net rating in the playoffs so far. For comparison, the 2019 Raptors had a +2.4 net rating from their bench during their championship run.",analysis,True
+"Stephen Curry's off-the-dribble three-point shooting has been incredible this season, with a 43.8% conversion rate on 5.5 attempts per game. This is a significant improvement from last season, where he shot 38.5% on 4.9 attempts per game.",analysis,True
+"I did some research on playoff trends and found that teams that rank top-5 in defensive efficiency during the regular season have gone on to win the championship 70% of the time since 2010. This bodes well for the Celtics and Bucks, who ranked 2nd and 3rd in defensive efficiency this season.",analysis,True
+"The Suns' decision to trade for Chris Paul has been a masterstroke, with the team's net rating improving by 5.5 points per 100 possessions since his arrival. Paul's 39.5% three-point shooting has been a major factor, stretching defenses and creating space for Devin Booker and Deandre Ayton.",analysis,True
+"Joel Embiid's free throw shooting has been a major issue this postseason, with a 69.2% conversion rate on 9.5 attempts per game. For comparison, Shaquille O'Neal shot 51.6% from the line during the 2000 playoffs, but he was still able to dominate due to his overwhelming size and athleticism.",analysis,True
+"The Warriors' small-ball lineup has been incredibly effective this season, with a +12.1 net rating in 234 minutes played. This lineup features Curry, Klay Thompson, Andrew Wiggins, Draymond Green, and Jordan Poole, and has been able to outscore opponents by an average of 14.1 points per 100 possessions.",analysis,True
+"I've been looking at the advanced statistics for Luka Doncic and I'm convinced he's a top-3 player in the league. He has a 28.4% usage rate and a 32.5% assist percentage, which is similar to James Harden's 2017-18 season where he won MVP.",analysis,True
+"The Nets' decision to trade for James Harden has been a disaster, with the team's net rating actually decreasing by 1.4 points per 100 possessions since his arrival. Harden's 40.2% three-point shooting has been a bright spot, but his lack of defense and high turnover rate have offset his scoring contributions.",analysis,True
+"I've been looking at Nikola Jokic's playoff stats and he's averaging 29.8 points, 11.8 rebounds, and 8.5 assists per game, which is insane. For context, the only other player to reach those numbers in a single postseason is LeBron James in 2012.",analysis,True
+"The Celtics' bench has been struggling, scoring just 28.5 points per game in the playoffs, which is 10th worst among all playoff teams. This is a major concern given that their starters are already logging heavy minutes, with Jayson Tatum averaging 40.2 minutes per game.",analysis,True
+"Curry's off-the-dribble three-point shooting has been a game-changer this season, with him making 43.8% of such shots. Historically, only Stephen Curry himself in 2015-2016 has made more than 40% of off-the-dribble threes while attempting at least 5 per game.",analysis,True
+"Looking at the Lakers' playoff run, I noticed they're 12-2 when LeBron James has a true shooting percentage above 60%, compared to 2-5 when he's below 55%. This emphasizes the importance of LeBron's efficiency in determining the Lakers' success.",analysis,True
+"The 76ers' decision to trade for Tobias Harris in 2019 has paid off, as he's provided a significant boost to their offense, increasing their points per 100 possessions from 109.5 to 114.1 when he's on the court. His contract may be expensive, but the on-court impact is undeniable.",analysis,True
+"I've been analyzing the Bucks' defensive strategy and noticed they're switching on 23.5% of defensive possessions, which is 5th highest in the league. This has helped them limit opponents to just 43.2% shooting from the field, 2nd best in the NBA.",analysis,True
+"The Nuggets' pace has increased significantly since the all-star break, going from 98.5 possessions per 48 minutes to 102.1. This change has correlated with an increase in their offensive efficiency, from 112.1 points per 100 possessions to 116.3.",analysis,True
+"The Raptors' success in the playoffs can be attributed to their ability to protect the paint, allowing just 42.1 points per game in the restricted area, which is best among all playoff teams. This is largely due to Marc Gasol's defensive prowess, who's blocking 2.5 shots per game.",analysis,True
+"Damian Lillard's clutch shooting has been incredible this season, making 48.5% of his field goal attempts in the last 5 minutes of games within 5 points. This is the highest mark among all players with at least 50 such attempts, and it's a major reason why the Blazers have been able to close out so many close games.",analysis,True
+"The Warriors' small-ball lineup, featuring Curry, Klay, and Draymond, has been dominate, outscoring opponents by 14.1 points per 100 possessions. This lineup has been used for 23.5% of their total minutes, and its success is a major reason why they've been able to stay competitive despite injuries to their big men.",analysis,True
+"I've been looking at Nikola Jokic's numbers and I'm convinced he's the most dominant big man in the league right now. His 8.8 assists per game this season are the highest by a center since Wilt Chamberlain in 1967-68, and his 32.4% usage rate is a testament to his incredible all-around skills.",analysis,True
+"The Celtics' struggles in the playoffs can be attributed to their lack of depth, specifically at the guard position. They've been outscored by an average of 5.5 points per 100 possessions when Marcus Smart is off the court, highlighting the need for a reliable backup point guard.",analysis,True
+"LeBron James' decision to join the Lakers in 2018 was widely criticized, but his on-court impact is undeniable. Since his arrival, the Lakers have increased their average points per game from 108.1 to 114.4, and their true shooting percentage has jumped from 55.3% to 58.1%.",analysis,True
+"The Warriors' small-ball lineup has been incredibly effective this season, outscoring opponents by 12.1 points per 100 possessions when Curry, Thompson, and Green share the court. This lineup's 42.1% three-point shooting is a key factor, as it stretches defenses to the breaking point.",analysis,True
+"I've been analyzing the trade market and I think the 76ers should consider trading for a veteran wing player. Since 2015, teams with a top-10 defensive rating have made up 75% of the NBA Finals participants, and the 76ers' current 15th-ranked defense is a major concern.",analysis,True
+"LeBron is the most overrated player of our generation, he's been carried to championships by his teammates his whole career",hot_take,True
+"The Warriors dynasty was a fluke, they wouldn't have won anything without the refs handing them games",hot_take,True
+Luka Doncic is already a top 3 player in the league and it's not even close,hot_take,True
+"The NBA is rigged to favor big market teams, it's a joke that small market teams even bother trying",hot_take,True
+"Giannis is a one trick pony, he's got no jump shot and will never be a true superstar",hot_take,True
+"The 76ers are the most disappointing team of the last decade, they've wasted Embiid's prime with terrible roster management",hot_take,True
+"Jordan was a selfish player who only cared about his own stats, he's not even in the conversation for greatest of all time",hot_take,True
+"The Clippers are the deepest team in the league and will win the championship next year, book it",hot_take,True
+"Russell Westbrook is the most clutch player in the league, he always shows up when it matters",hot_take,True
+"Popovich is the most overrated coach in NBA history, he's only won championships because of his talent, not his coaching ability",hot_take,True
+"LeBron is the most overrated player of our generation, he's been carried to championships by his teammates his whole career",hot_take,True
+"The Warriors are a joke without Curry, they'd be a lottery team if he got traded",hot_take,True
+Giannis is the clear-cut best player in the league and if you don't think so you're blind,hot_take,True
+"The Lakers are going to win the championship next year, mark my words",hot_take,True
+"Popovich is the most overhyped coach in NBA history, he's had all-time great teams his whole career",hot_take,True
+"Damian Lillard is a top 3 point guard of all time, don't @ me",hot_take,True
+"The Celtics have the brightest future in the league, they're going to dominate for years to come",hot_take,True
+"The 76ers will never win a championship with Embiid as their franchise player, he's too injury prone",hot_take,True
+"The Clippers are the most disappointing team of the last decade, they've had all the talent in the world and done nothing with it",hot_take,True
+"Coach Kidd is a genius and will lead the Mavericks to multiple championships, he's the best young coach in the game",hot_take,True
+"LeBron is the most overrated player of our generation, he's been carried to championships by his teammates his whole career",hot_take,True
+The Warriors dynasty was a fluke and they would've been a 5 seed without Curry,hot_take,True
+"Joel Embiid is the best player in the league right now, anyone saying otherwise is blind",hot_take,True
+"The Lakers will never win a championship with AD as their best player, he's too soft",hot_take,True
+"Popovich is the most overrated coach in NBA history, he's only won because of his talent",hot_take,True
+"The 76ers are the most disappointing team of the past decade, they've wasted Embiid's prime",hot_take,True
+"Russell Westbrook is a top 5 player all time, his haters are just jealous of his athleticism",hot_take,True
+"The Nets are going to win the championship next year, their superteam is unbeatable",hot_take,True
+"The Bulls will never be relevant again, their front office is clueless",hot_take,True
+"Giannis is not even a top 3 player in the league, he's a one trick pony with no shooting range",hot_take,True
+"LeBron is absolutely not a top 5 player all time, he's a product of a weak era and got carried to most of his championships",hot_take,True
+"The Warriors are the most overhyped team in NBA history, they only won because of refs and a weak West",hot_take,True
+Giannis is the most dominant player in the league and if you don't think so you're blind,hot_take,True
+"Popovich is a vastly overrated coach, any decent coach could've won with the talent he's had",hot_take,True
+Jordan is still the GOAT and if you think otherwise you're a young kid who doesn't know any better,hot_take,True
+"The Lakers will never win another championship with LeBron on the team, he's a toxic locker room presence",hot_take,True
+"The Celtics have the brightest future in the league, they're going to dominate for the next decade",hot_take,True
+"Harden is a chucker who only cares about his own stats, he'll never lead a team to a championship",hot_take,True
+"The Nets are the most disappointing team in the league, they've wasted their potential with terrible coaching and front office moves",hot_take,True
+"If you think Curry is better than Kyrie you're an idiot, Kyrie is a way more clutch and talented player",hot_take,True
+"LeBron is the most overrated player of our generation, he's been carried to multiple championships by his teammates",hot_take,True
+"The Warriors are a joke without Curry, they're a mediocre team at best",hot_take,True
+"Giannis is the real MVP every year, anyone who says otherwise is a casual fan",hot_take,True
+"The Lakers will never win a championship with AD as their second option, he's too soft",hot_take,True
+"Popovich is the most overhyped coach in NBA history, he's only won because of his talent-filled rosters",hot_take,True
+"KD is a traitor and will never be considered an all-time great, his legacy is tarnished forever",hot_take,True
+"The Celtics are the most disappointing team of the past decade, they've wasted so much young talent",hot_take,True
+"Harden is a ball hog who ruins every team he plays for, he's a toxic presence in the locker room",hot_take,True
+"The Bulls will win the championship next year, they have the most talented young core in the league",hot_take,True
+"Coach K is the reason why the USA basketball team has struggled in international competition, his old-school coaching style is outdated and ineffective",hot_take,True
+"LeBron is the most overhyped player in NBA history, he's never carried a team to a championship without another all-star",hot_take,True
+The Warriors dynasty was a fluke and they wouldn't have won anything without the refs handing them games,hot_take,True
+"Giannis is a more dominant force than Shaq ever was, it's not even close",hot_take,True
+The Clippers are the biggest choke artists in the league and will never win a championship,hot_take,True
+Luka is already a top 5 player all-time and it's laughable to suggest otherwise,hot_take,True
+Popovich is a vastly overrated coach who only won championships because of his talent-stacked teams,hot_take,True
+The 76ers have the brightest future in the league and will be dominating for years to come,hot_take,True
+"KD is a traitor and his ring with the Warriors doesn't count, he's still a loser in my book",hot_take,True
+"The Bulls would have won 10 championships in a row if Jordan didn't retire, they were that unstoppable",hot_take,True
+The Nuggets are a complete joke and will never make it out of the second round with Jokic as their leader,hot_take,True
+"LeBron is the most overhyped player in NBA history, he's never been able to carry a team to a championship without another superstar",hot_take,True
+The Warriors dynasty was a complete fluke and they'd have been a 5th seed without Curry,hot_take,True
+"Giannis is the most dominant player in the league and it's not even close, anyone who thinks otherwise is blind",hot_take,True
+"The Lakers will never win another championship with LeBron on the team, he's a toxic leader",hot_take,True
+"Popovich is the most overrated coach in NBA history, he's only won championships because of Tim Duncan",hot_take,True
+The 76ers are the most disappointing team in the league and it's all because of Embiid's lack of work ethic,hot_take,True
+KD is a traitor and will never be considered an all-time great because of his move to the Warriors,hot_take,True
+The Rockets are the most exciting team to watch in the league and will win a championship within the next 3 years,hot_take,True
+The Celtics are the most dysfunctional team in the league and will never win a championship with their current core,hot_take,True
+"Coaching doesn't matter in the NBA, any decent coach can win a championship with a talented roster",hot_take,True
+"LeBron is the most overrated player of our generation, he's been carried by his teammates his whole career",hot_take,True
+"The Warriors are a joke without Curry, they're nothing more than a mediocre team with a bunch of role players",hot_take,True
+If Giannis doesn't win a championship in the next 2 years his legacy is forever tarnished,hot_take,True
+"The Lakers are going to win the championship next year and it's not even going to be close, they're on a whole different level than every other team",hot_take,True
+"Popovich is the most overhyped coach in NBA history, he's only won championships because he's had the best players",hot_take,True
+JUST WATCHED LUKAHit A BUZZER BEATER TO BEAT THE LAKERS!!!!,reaction,True
+I'm still in shock after that comeback win by the Nuggets last night!,reaction,True
+DAME TIME IS REAL!!!!!!,reaction,True
+Can't believe we blew a 20 point lead against the Celtics,reaction,True
+WHAT A BLOCK BY GIANNIS!!!!!!,reaction,True
+Just found out KD is out for the season and I'm devastated,reaction,True
+THIS IS THE MOST HYPED I'VE EVER BEEN FOR A REGULAR SEASON GAME!!!!!!,reaction,True
+I'm literally crying after that tough loss to the Warriors,reaction,True
+LEBRON JUST HIT A GAME WINNER AND I LOST MY VOICE!!!!,reaction,True
+"Still can't believe the trades that went down today, what a wild day in the NBA!!!!!",reaction,True
+WOW WHAT A BUZZER BEATER BY LUKA!!!!!!,reaction,True
+I'm still in shock after that comeback win last night!!!!,reaction,True
+Just watched the highlights of Giannis' 50 piece and I'm HYPED!!!!!,reaction,True
+CAN'T BELIEVE WE BLEW A 20 POINT LEAD!!!!!!,reaction,True
+Dame just hit a game winner and I'm FREAKING OUT!!!!,reaction,True
+"Injury news is killing me, first Harden now KD?????",reaction,True
+What a ridiculous trade!!! We just got robbed!!!!,reaction,True
+I'm speechless after that 4th quarter collapse...,reaction,True
+STEPH JUST HIT 12 THREES TONIGHT!!!!!!,reaction,True
+Down by 15 with 2 mins left and we pull off the W!!!!!!,reaction,True
+JUST WATCHED LUKA HIT A BUZZER BEATER TO BEAT THE LAKERS!!!!,reaction,True
+I'm still in shock after that comeback win against the Celtics,reaction,True
+DAME JUST TOOK OVER THE 4TH QUARTER AND I'M HYPED!!!!,reaction,True
+Can't believe we blew a 20 point lead to the Nets,reaction,True
+STEPH JUST DROPPED 40 ON THE BULLS AND I'M LOSING MY MIND!!!!,reaction,True
+That loss to the Suns last night still hurts,reaction,True
+DID NOT SEE THAT TRADE COMING!!!!!!!,reaction,True
+GIANNIS JUST THREW DOWN THE MOST VIOLENT DUNK I'VE EVER SEEN!!!!,reaction,True
+Injury update: our star player is out for the season and I'm devastated,reaction,True
+WHAT A COMEBACK BY THE 76ERS TONIGHT!!!!!!,reaction,True
+WOW WHAT A BUZZER BEATER BY LUKA!!!!,reaction,True
+I'm still in shock after that comeback win against the Lakers last night,reaction,True
+Just watched the highlights of Giannis' 50 point game and I'm HYPED,reaction,True
+CAN'T BELIEVE WE BLEW A 20 POINT LEAD!!!!,reaction,True
+DAME TIME IS REAL!!!!!!,reaction,True
+That loss to the Nets is a tough pill to swallow,reaction,True
+Just found out my boy Zion is out for the season with an injury and I'm devastated,reaction,True
+WHAT A BLOCK BY JOEL EMBIID!!!!,reaction,True
+I'm FREAKING OUT after that insane 4th quarter comeback against the Celtics,reaction,True
+TRAE YOUNG JUST HIT A GAME WINNER AND I LOST MY VOICE!!!!!!,reaction,True
+JUST WATCHED LUKA HIT A BUZZER BEATER!!!!!!,reaction,True
+I'm still in shock after that comeback win against the Lakers last night!,reaction,True
+WHAT A GAME BY GIANNIS!!!!! 50 points and the Bucks are going to the finals!,reaction,True
+Devastated by the injury news... our season is over,reaction,True
+DID NOT SEE THAT TRADE COMING!!!!!! Knicks just got a lot more interesting,reaction,True
+I'm speechless after that 4th quarter collapse... what happened to our defense??,reaction,True
+LEBRON JUST TOOK OVER THE GAME!!!!!!,reaction,True
+That loss to the Celtics hurts... we should've had it in the bag,reaction,True
+STEPH IS BACK!!!!!  what a performance by the Warriors tonight,reaction,True
+ARE YOU KIDDING ME!!!!!! that game winner by Dame was insane!!!!!!,reaction,True
+JUST WATCHED LUKA HIT A BUZZER BEATER TO BEAT THE LAKERS!!!!,reaction,True
+I'm still in shock after that comeback win against the Warriors last night!,reaction,True
+DAME JUST DROPPED 50 ON THE CELTS!!!!!!,reaction,True
+Can't believe we blew a 20 point lead to the Nets...,reaction,True
+GIANNIS JUST THREW DOWN THE MOST VIOLENT DUNK I'VE EVER SEEN!!!!,reaction,True
+My heart is broken after that loss to the 76ers...,reaction,True
+WHAT A BLOCK BY RUDY GOBERT!!!!,reaction,True
+Just found out our star player is out for the season with an injury... gutted,reaction,True
+WE JUST TRADED FOR KEVIN DURANT!!!!!,reaction,True
+I'M FREAKING OUT AFTER THAT 4TH QUARTER COMEBACK AGAINST THE ROCKETS!!!!,reaction,True
+WOW WHAT A BUZZER BEATER BY LUKA!!!!,reaction,True
+I'm still in shock after that comeback win last night!!,reaction,True
+Just witnessed the worst collapse in NBA history... my heart is broken,reaction,True
+DAME TIME IS REAL!!!!!!,reaction,True
+Can't believe we just traded away our best player...,reaction,True
+STEPH CURRY IS A WIZARD!!!!,reaction,True
+That game last night was an instant classic!!,reaction,True
+Injury news is killing me... out for the season???,reaction,True
+WHAT A BLOCK BY GIANNIS!!!!!!,reaction,True
+I'M FREAKING OUT AFTER THAT 20 POINT COMEBACK WIN!!!!,reaction,True
+JUST WATCHED THE ROCKETS COME BACK FROM 20 DOWN TO WIN IN OT!!!!,reaction,True
+I'm still in shock after that buzzer beater by Lillard last night!!,reaction,True
+Can't believe we just traded away our franchise player...,reaction,True
+DAME TIME IS REAL!!!!!!,reaction,True
+That loss to the Cavs was a tough pill to swallow... ugh,reaction,True
